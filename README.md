@@ -7,6 +7,7 @@ A collection of [Claude skills](https://docs.claude.com/en/docs/agents-and-tools
 | Skill | What it does |
 |---|---|
 | [brown-ccc-syllabus-check](skills/brown-ccc-syllabus-check/SKILL.md) | Checks a Brown undergraduate syllabus against the College Curriculum Council (CCC) requirements, including the 180-hour workload rule, then interviews the instructor and drafts a compliant revision. |
+| [accessible-readings](skills/accessible-readings/SKILL.md) | Turns an assigned reading (digital PDF, scan, retyped copy or web page) into an accessible tagged PDF with bookmarks and printed page numbers, then uploads it to Canvas and links it on the Reading List, weekly pages and modules. |
 
 ## Installing a skill
 

@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<title>AUTHOR (YEAR), TITLE (accessible version)</title>
+<meta name="author" content="AUTHOR">
+<meta name="description" content="Accessible reformatted copy of AUTHOR (YEAR), TITLE.">
+<style>
+@page { size: Letter; margin: 1in; @bottom-center { content: counter(page); font: 11pt Georgia, serif; color:#333 } }
+body { font: 12pt/1.55 Georgia, "Times New Roman", serif; color:#111; }
+h1 { font-size: 22pt; line-height:1.2; margin: 0 0 .2em; }
+.byline { font-size: 13pt; margin: 0 0 .2em; }
+.src { font-size: 10.5pt; margin: 0 0 1em; }
+h2 { font-size: 17pt; margin: 1.6em 0 .5em; break-before: page; break-after: avoid; }
+h2:first-of-type { break-before: auto; }
+h3 { font-size: 14pt; margin: 1.4em 0 .4em; break-after: avoid; }   /* headings must be >13pt: post.py finds them by size */
+p { margin: 0 0 .8em; }
+blockquote { margin: 0 0 .8em 1.5em; font-size: 11pt; } blockquote p { margin: 0 0 .5em; }
+.pg { font-size: 9.5pt; font-family: Arial, Helvetica, sans-serif; color:#444; white-space: nowrap; }
+.note-box { font-size: 10.5pt; border: 1px solid #555; padding:.6em .8em; margin: 0 0 1.2em; }
+ol.paren { list-style: none; padding-left: 1.5em; } ol.paren li { margin: 0 0 .5em; }
+ol.notes { font-size: 11pt; } ol.notes li { margin: 0 0 .5em; }
+ul.refs { list-style: none; padding-left: 0; }
+ul.refs li { margin: 0 0 .5em 1.5em; text-indent: -1.5em; font-size: 11pt; }
+table { border-collapse: collapse; width: 100%; font-size: 11pt; margin: 0 0 .4em; }
+caption { text-align: left; margin-bottom: .4em; }
+th, td { border: 1px solid #777; padding: .3em .5em; text-align: left; vertical-align: top; }
+figure { margin: 1em 0; } figure img { max-width: 100%; } figcaption { font-size: 11pt; margin: .3em 0; }
+.tnote { font-size: 10.5pt; } sup a { text-decoration: none; }
+</style></head><body>
+<p class="note-box"><strong>About this copy.</strong> This is an accessible reformatted copy of ..., made for course use.
+The printed page numbers are kept in square brackets, such as [19], where each printed page begins.
+Notes are at the end of each chapter, with links back to the text. [Say what was left out, what was retyped or fixed,
+and any spelling kept as printed.]</p>
+<h1>TITLE</h1>
+<p class="byline">AUTHOR</p>
+<p class="src">Full citation, with DOI or URL. Page range.</p>
+<!-- body: h2 / h3 / p / blockquote / figure / table / ol.notes -->
+</body></html>
